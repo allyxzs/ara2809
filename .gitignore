@@ -1,0 +1,15 @@
+# ARA 2809 Heritage Guide · Empires — local-first artefacts
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+.cache/
+# Personal routes, visit notes and exported guides stay local
+*.local.json
+routes/
+exports/
+photos/
